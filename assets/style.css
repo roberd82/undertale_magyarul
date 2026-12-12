@@ -48,6 +48,10 @@ h2 {
     color: #ffff00;
 }
 
+.pixelart {
+    image-rendering: pixelated;
+}
+
 /* -- GOMBOK -- */
 .battle-menu-container {
     display: flex;
